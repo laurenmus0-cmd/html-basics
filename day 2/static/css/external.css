@@ -1,0 +1,39 @@
+h1{
+    color:aqua;
+    text-align:center;
+    text-decoration:underline;
+}
+body{
+    background-color:white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+th{
+    color:red;
+    font-size:30px;
+    background-color: burlywood;
+    font-style:oblique;
+}
+table{
+    width: 100%;
+    margin:100px auto;
+    border:1px solid black
+}
+td{
+    font-style: italic;
+    color: blue
+}
+tr{
+    background-color: lightblue;
+}
+
+
+
+
+
+
+
+
+
+
+

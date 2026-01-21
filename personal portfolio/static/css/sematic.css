@@ -1,0 +1,66 @@
+body{
+    font-family: cursive;
+    margin;
+}
+header{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+}
+nav ul{
+    list-style-type: none;
+}
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a{
+    color: blueviolet;
+    padding: 5px;
+    border-radius: 5px;
+}
+nav ul li a:hover{
+    color: chocolate;
+    background-color:blue;
+}
+main{
+    width:80%;
+    margin:10px auto;
+    background-color: aquamarine;
+}
+section{
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 5px brown;
+}
+h2{
+    color: blue;
+}
+h3{
+    color: blueviolet;
+}
+.intro{
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 2px red;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+footer{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+    color:white;
+    width:80%;
+    margin:10px auto;
+}
+form{
+    background-color: aquamarine;
+    margin: 10px auto;
+    padding: 20px;
+    text-align: center;
+    width: 400px;
+
+}
